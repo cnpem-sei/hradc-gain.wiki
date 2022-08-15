@@ -1,5 +1,7 @@
 ### **Model: FBP**
 
+### BID: 003
+
 ## HRADC 1
 _Desc.:_
 
@@ -39,5 +41,3 @@ _Gain:_
 ```diff
 + 1.25 A/V
 ```
-
-## BID: 003
