@@ -1,23 +1,31 @@
-Model: FAP
+**Model: FAP**
 
 ## HRADC 1
-### Desc.:
-### Power Supply: 
-### Gain : 32 A/V
+_Desc.:_
+
+_Power Supply: _
+
+_Gain :_ 32 A/V
 
 ## HRADC 2
-### Desc.:
-### Power Supply:
-### Gain : 32 A/V
+_Desc.:_
+
+_Power Supply: _
+
+_Gain :_ 32 A/V
 
 ## HRADC 3
-### Desc.:
-### Power Supply:
-### Gain : 10 V/V
+_Desc.:_
+
+_Power Supply: _
+
+_Gain :_ 10 V/V
 
 ## HRADC 4
-### Desc.: --
-### Power Supply:
-### Gain : --
+_Desc.:_ --
+
+_Power Supply: _
+
+_Gain :_ --
 
 ## BID: 001
