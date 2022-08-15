@@ -1,6 +1,6 @@
 **Model: FBP**
 
-## HRADC 1:
+## HRADC 1
 _Desc.:_
 
 _Power Supply:_ TB-02:PS-QD2A 
