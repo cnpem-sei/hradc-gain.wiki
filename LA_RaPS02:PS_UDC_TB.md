@@ -28,7 +28,7 @@ _Power Supply:_
 
 _Gain :_ 
 ```diff
-! +10 V/V
+! + 10 V/V
 ```
 
 ## HRADC 4
